@@ -8,8 +8,7 @@ title: User Needs and Benchmarking
 
 **Keywords:** "laundry folding device"
 
-**Search Results Link:** 
-https://www.amazon.com/s?k=laundry+golding+device&crid=2M77VR378QPZK&sprefix=laundry+folding+devic%2Caps%2C312&ref=nb_sb_noss_2
+**Search Results Link:** https://www.amazon.com/s?k=laundry+golding+device&crid=2M77VR378QPZK&sprefix=laundry+folding+devic%2Caps%2C312&ref=nb_sb_noss_2
 
 ### Selected Products
 
@@ -62,7 +61,7 @@ https://www.amazon.com/s?k=laundry+golding+device&crid=2M77VR378QPZK&sprefix=lau
 
 **Search Results Link:** https://www.amazon.com/s?k=laundry+device&crid=HSSPNQG3YI42&sprefix=laundry+device%2Caps%2C183&ref=nb_sb_noss_1
 
-#### 2. https://www.amazon.com/dp/B0F6TP8JSW?_encoding=UTF8&psc=1&ref_=cm_sw_r_cp_ud_dp_ENXCRRHNG9S5AM3BNJ9T  (link to the product)
+#### 2. [Wall Mounted Drying Rack](https://www.amazon.com/dp/B0F6TP8JSW?) (link to the product)
 
 <img width="1477" height="1148" alt="image" src="https://m.media-amazon.com/images/I/71LGsjp1DvL._AC_SX679_.jpg" />
 
@@ -107,11 +106,11 @@ https://www.amazon.com/s?k=laundry+golding+device&crid=2M77VR378QPZK&sprefix=lau
 
 **Keywords:** "rolling shirt folder"
 
-**Search Results Link:** [eBay Search Results](https://www.ebay.com/sch/i.html?_nkw=rolling+shirt+folder)
+**Search Results Link:** https://www.ebay.com/sch/i.html?_nkw=rolling+shirt+folder
 
 ### Selected Products
 
-#### 3. [Shirt Folding Board](https://www.ebay.com/itm/307047973730)
+#### 3. [Calm Green Shirt Folding Board](https://www.ebay.com/itm/307047973730) (link to the product)
 
 <img width="1477" height="1148" alt="image" src="https://i.ebayimg.com/images/g/8QcAAeSwHBRqTThS/s-l1600.webp" />
 
@@ -214,7 +213,7 @@ https://www.amazon.com/s?k=clothes+iron+heat+press
 
 ### Selected Products
 
-#### 1. [OGHom 2-in-1 Iron & Steamer for Clothes](https://www.amazon.com/OGHom-Steamer-Clothes-Handheld-Garment/dp/B0GXY76NQC)
+#### 1. [OGHom 2-in-1 Iron & Steamer for Clothes](https://www.amazon.com/OGHom-Steamer-Clothes-Handheld-Garment/dp/B0GXY76NQC) (link to the product)
 
 <img width="1079" height="1500" alt="OGHom 2-in-1 Iron & Steamer" src="https://m.media-amazon.com/images/I/7166gnQ+9jL._AC_SL1500_.jpg" />
 
