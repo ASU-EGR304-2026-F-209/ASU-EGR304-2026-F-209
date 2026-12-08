@@ -8,7 +8,7 @@ title: Team Block Diagram
 
 **Figure 1:** Team 209 block diagram for the Automated Laundry Folding Device.
 
-The draw.io source file for this diagram can be downloaded [here](Team_Block_Diagram_Source.zip).
+The draw.io source file for this diagram can be downloaded [here](Team_Block_Diagram.zip).
 
 ## How the Block Diagram Is Structured
 
