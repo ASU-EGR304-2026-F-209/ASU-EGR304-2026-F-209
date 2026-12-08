@@ -23,6 +23,11 @@ Our team is developing an automated laundry folding device dedicated to make fol
 
 This website documents our progress throughout the project, from initial planning and component selection to design, assembly, testing, and final evaluation.
 
+## Final Project
+
+![Final System](TeamPictureEGR304.jpg)
+
+*Figure 1. Final hardware setup of the automated laundry folding device, showing two of the four individual subsystems.*
 
 ## Team Members Datasheet links
 
@@ -31,4 +36,4 @@ This website documents our progress throughout the project, from initial plannin
 | Kristen Giovanetto     | https://kristen-giovanetto.github.io/Giovanetto_EGR304DataSheetTemplate/ |
 | Diego Suarez           | https://github.com/dsuare10/dsuare10_EGR304_F26.github.io |
 | Zainan Zarif           | https://zainanzarif.github.io/ZainanZarif_EGR304_F26.github.io/ |
-| Ruben Esquer           | https://github.com/rdesquer-png/rdesquer-png_EGR304_F26.github.io |
+| Ruben Esquer           | https://rdesquer-png.github.io/rdesquer-png_EGR304_F26.github.io/ |
