@@ -5,26 +5,14 @@ title: Resources
 
 # Resources
 
-This section contains supporting documentation, images, videos, and design files associated with the final automated laundry folding device.
+This section documents the final hardware development and subsystem integration of the automated laundry folding device.
 
 ## Final System
 
-[Insert at least one picture of the completed device.]
+![Final System](TeamPictureEGR304.jpg)
 
-[Provide a brief description of the final system shown in the image.]
+*Figure 1. Final hardware setup during subsystem integration.*
 
-## System Demonstration
+The image above shows two of the four individual PCBs designed for the automated laundry folding device, including PIC18F57Q43 microcontrollers, a DC motor, and electrical connections between subsystems.
 
-[Embed YouTube videos demonstrating the operation of the final device, if available.]
-
-[Briefly describe what each video demonstrates.]
-
-## CAD Files
-
-[Upload the final SolidWorks or Fusion 360 CAD files as a ZIP file to the GitHub repository, if applicable.]
-
-[Insert a download link to the ZIP file.]
-
-## Additional Resources
-
-[Include any additional images, design files, or supporting documentation relevant to the final project.]
+Only two of the four PCBs were integrated because not all team members completed their respective subsystems. As a result, full system integration and verification could not be completed. However, the assembled hardware demonstrates the team's progress toward the proposed final design.
