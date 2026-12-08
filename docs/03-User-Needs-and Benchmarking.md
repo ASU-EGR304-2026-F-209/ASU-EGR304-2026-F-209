@@ -162,8 +162,6 @@ https://www.amazon.com/s?k=self+watering+plant+system&crid=11H45BW7Q04ET&sprefix
 
 #### 1. [LetPot Automatic Watering System for Potted Plants](https://www.amazon.com/Automatic-Watering-Control-Irrigation-Shortage/dp/B0D982BBSB/ref=sr_1_6?crid=11H45BW7Q04ET&dib=eyJ2IjoiMSJ9.jvof08LzLUhCflGAmhbAQ-yARD6ZL0EhVO90k6bQ08TtbIN5-azTUsHKqao_QfjpdVV_SPzExaXyGfpAl6Ir-6gCaCPABqOSr_fJXQorQfOPlEYiaiviQUztz8hp1FQnXguAbQSN2dklX1jtxsjyxKIKkiny-yOqj8Qs-WEFW9OSWGanBKculkPqXBfuUpifUBVt7-9CdyvwgBN5knBmGb8-RupPFt0e9R16gXVnaDwdnIdbLo1agtgvNxbzewcH9oyyQAPfULpm7xvaPeUCanTdnLvXCLQDFkJYVA-1qXw.ttVtzBkF7WY7eGZpXn4OvZ4yZuf0G6BxloF1SG5WMM4&dib_tag=se&keywords=self%2Bwatering%2Bplant%2Bsystem&qid=1789452206&sprefix=self%2Bwatering%2Bplant%2Bsystem%2Caps%2C336&sr=8-6&th=1) (link to the product)
 
-![](image1.png)
-
 <img width="1306" height="1270" alt="image" src="https://github.com/user-attachments/assets/15798720-c4ef-48db-8eff-1cff86707f12" />
 
 * Price: $69.99
